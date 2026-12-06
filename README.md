@@ -56,13 +56,6 @@ A data analysis project focused on data cleaning, handling missing values, group
 
 [View Repository](https://github.com/miguelpadua161-netizen/projeto_vendas)
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=miguelpadua161-netizen&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=miguelpadua161-netizen&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
