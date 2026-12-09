@@ -1,64 +1,47 @@
-# Miguel Padua
+# Hi, I'm Miguel 👋
 
-### Python Developer | Aspiring Machine Learning Engineer
+**Aspiring Machine Learning Engineer · Python · Data Analysis**
 
-I'm a developer focused on Python, Data Science and Artificial Intelligence, with a growing interest in Machine Learning and Deep Learning.
+I'm building my foundation in Python and data analysis, one project at a time. My goal is to become a Machine Learning Engineer, so I'm learning how to take raw data, clean it, analyze it and, soon, train models with it.
 
-I enjoy building projects, solving technical problems and continuously improving my programming skills.
-
----
-
-## 👨‍💻 About Me
-
-- 🐍 Python developer with an intermediate level of experience.
-- 📊 Experience working with NumPy and Pandas.
-- 🗄️ Comfortable working with SQL databases.
-- 🔧 Familiar with Git and GitHub for version control.
-- 🤖 Focused on developing my knowledge of Machine Learning and Artificial Intelligence.
-- 🌎 Interested in building technology with global impact.
+📍 Brazil · 🗣️ Portuguese (native) · English (studying every day)
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tools I use
 
-### Programming Language
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Data Analysis
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-### Database
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Development Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 🎯 Current Focus
+## 🚀 Featured project
 
-- Data Science and Statistical Analysis
-- Machine Learning Fundamentals
-- Deep Learning
-- Linear Algebra for AI
-- Python Development
+### [Sales Data Analysis](https://github.com/miguelpadua161-netizen/projeto_vendas)
+`Python` `NumPy` `Pandas`
 
----
+A small end-to-end data project: generate data, clean it and analyze it.
 
-## 🚀 Featured Projects
-
-### Sales Data Analysis
-**Python | NumPy | Pandas**
-
-A data analysis project focused on data cleaning, handling missing values, grouping and statistical analysis using synthetic sales data.
-
-[View Repository](https://github.com/miguelpadua161-netizen/projeto_vendas)
-
+- Generated 200 synthetic sales records with NumPy, leaving 10 values missing on purpose
+- Cleaned the data with Pandas: each missing price was filled with the average of **its own product** (`groupby` + `transform`), because one global average would distort the results
+- Analyzed sales with `groupby`: total by city, average price and number of sales by product
+- Result: the city with the most sneaker sales (Franca, 33 units) also had the highest sneaker revenue
 
 ---
 
-### Always Learning. Always Building.
+## 📚 Learning right now
 
-*Building today the skills to develop tomorrow's intelligent systems.*
+- Data visualization with Matplotlib
+- Statistics and linear algebra for machine learning
+- Machine learning fundamentals
+
+---
+
+## 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/miguel-padua-b993863a3/
+- Email: miguelpadua161@gmail.com
